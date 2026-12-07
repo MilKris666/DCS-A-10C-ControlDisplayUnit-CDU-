@@ -34,3 +34,5 @@ I have decided to offer the 3D files only for a small fee from now on.**
 
 [![YouTube Video](https://img.youtube.com/vi/ZdimINy00ak/0.jpg)](https://www.youtube.com/shorts/ZdimINy00ak)
 
+![Alt text](WIP_A-10C_Cockpit.jpg)
+
