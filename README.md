@@ -31,3 +31,6 @@ Creative Commons Attribution-NonCommercial 4.0 International Public License
 
 **My projects have been downloaded thousands of times in the past. Providing the files and creating a guide is very time-consuming.
 I have decided to offer the 3D files only for a small fee from now on.**
+
+[![YouTube Video](https://img.youtube.com/vi/ZdimINy00ak/0.jpg)](https://www.youtube.com/shorts/ZdimINy00ak)
+
