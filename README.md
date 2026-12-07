@@ -2,7 +2,7 @@
 
 **3D files and instructions to follow... stay tuned**
 
-This is my CDU for the A-10C. It’s built around a 3.5-inch HDMI display. I chose HDMI because the Arduino-driven display I tried had a very low refresh rate. With HDMI, I can also show display exports from other DCS aircraft, such as the F-14B(U).
+This is my CDU for the A-10C. It’s built around a 3.5-inch HDMI display. I chose HDMI because the Arduino-driven display I tried had a very low refresh rate. With HDMI, I can also show display exports from other DCS aircraft, such as the F-14B(U). I engraved the labels with a laser, but **I've added another version of the buttons where the labels are raised so they can be printed directly with a 3D printer.**
 
 **Option 1 — Leo Bodnar BBI-64**
 
@@ -19,7 +19,7 @@ This is my CDU for the A-10C. It’s built around a 3.5-inch HDMI display. I cho
 
 If you have no idea how to set up DCS BIOS or upload code to an Arduino, make sure to check out this tutorial by Hornetsnest! https://www.youtube.com/watch?v=ZGoG54vNyyI
 
-I engraved the labels with a laser, but **I've added another version of the buttons where the labels are raised so they can be printed directly with a 3D printer.**
+
 
 
 
