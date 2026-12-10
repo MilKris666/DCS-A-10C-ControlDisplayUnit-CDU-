@@ -1,4 +1,4 @@
-![Alt text](CDU.jpg)
+![CUD](images/CDU.jpg)
 
 **3D files and instructions to follow... stay tuned**
 
@@ -35,5 +35,5 @@ I have decided to offer the 3D files only for a small fee from now on.**
 [![YouTube Video](https://img.youtube.com/vi/ZdimINy00ak/0.jpg)](https://www.youtube.com/shorts/ZdimINy00ak)
 
 **CDU in A-10C WIP Cockpit**
-![Alt text](WIP_A-10C_Cockpit.jpg)
+![CUD](imagesWIP_A-10C_Cockpit.jpg)
 
