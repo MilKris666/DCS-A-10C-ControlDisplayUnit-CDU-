@@ -2,6 +2,8 @@
 
 **3D files and instructions to follow... stay tuned**
 
+Demo: https://www.youtube.com/shorts/ZdimINy00ak
+
 This is my CDU for the A-10C. It’s built around a 3.5-inch HDMI display. I chose HDMI because the Arduino-driven display I tried had a very low refresh rate. With HDMI, I can also show display exports from other DCS aircraft, such as the F-14B(U). I engraved the labels with a laser, but **I've added another version of the buttons where the labels are raised so they can be printed directly with a 3D printer.**
 
 **Option 1 — Leo Bodnar BBI-64**
@@ -31,9 +33,6 @@ Creative Commons Attribution-NonCommercial 4.0 International Public License
 
 **My projects have been downloaded thousands of times in the past. Providing the files and creating a guide is very time-consuming.
 I have decided to offer the 3D files only for a small fee from now on.**
-
-[![YouTube Video](https://img.youtube.com/vi/ZdimINy00ak/0.jpg)](https://www.youtube.com/shorts/ZdimINy00ak)
-
 
 ![CUD](images/CDU_CAD_1.png)
 
