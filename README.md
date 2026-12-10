@@ -43,7 +43,7 @@ I have decided to offer the 3D files only for a small fee from now on.**
 
 ![CUD](images/CDU_AAP_CAD_2.png)
 
-![CUD](images/CDU_APP_CAD_3.png)
+![CUD](images/CDU_AAP_CAD_3.png)
 
 ![CUD](images/CDU__CAD_LEO_BODNAR_BBI64.png)
 
