@@ -1,11 +1,13 @@
-// ****************************
-// *****   A-10C CDU     ******
-// *****   by MilKris    ******
-// **************************** 
+// ============================================================
+// DCS A-10C / A-10C II CDU
+//
+// by MilKris  
 //
 // ONLY WORKS WITH ARDUINO MEGA 2560
 // Pushbuttons: connect each input to GND through its switch. Rockers: connect the common terminal to GND.
 // D0/D1: USB-Serial. A13-A15: available.
+// ============================================================
+
 #define DCSBIOS_IRQ_SERIAL
 #include "DcsBios.h"
 
