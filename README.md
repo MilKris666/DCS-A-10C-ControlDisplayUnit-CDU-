@@ -71,8 +71,32 @@ Creative Commons Attribution-NonCommercial 4.0 International Public License
 **My projects have been downloaded thousands of times in the past. Providing the files and creating a guide is very time-consuming.
 I have decided to offer the 3D files only for a small fee from now on.**
 
-[![YouTube Video](https://img.youtube.com/vi/ZdimINy00ak/0.jpg)](https://www.youtube.com/shorts/ZdimINy00ak)
+![CUD](images/CDU_CAD_1.png)
+
+![CUD](images/CDU_AAP_CAD_5.png)
+
+![CUD](images/CDU_APP_CAD_1.png)
+
+![CUD](images/CDU_AAP_CAD_2.png)
+
+![CUD](images/CDU_AAP_CAD_3.png)
+
+![CUD](images/CDU__CAD_LEO_BODNAR_BBI64.png)
+
+![CUD](images/CDU_CAD_ARDUINO-MEGA.png)
+
+![CUD](images/CDU_APP_CAD_4.png)
+
+![CUD](images/CDU_CAD_2.png)
+
+![CUD](images/AAP_CAD_4.png)
+
+![CUD](images/AAP_CAD_3.png)
+
+![CUD](images/CDU_3D-Buttons.jpg)
+
+
 
 **CDU in A-10C WIP Cockpit**
-![Alt text](WIP_A-10C_Cockpit.jpg)
+![CUD](images/WIP_A-10C_Cockpit.jpg)
 
